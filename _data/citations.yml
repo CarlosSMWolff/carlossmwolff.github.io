@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-02'
+  last_updated: '2026-12-04'
   source: serpapi
 papers:
   -VPPZ8YAAAAJ:bFI3QPDXJZMC:
@@ -177,7 +177,7 @@ papers:
         delay-in-days: 0
         URL: https://creativecommons.org/licenses/by/4.0/
   -VPPZ8YAAAAJ:XiSMed-E-HIC:
-    citations: 208
+    citations: 209
     author: &id003
     - given: Kai
       family: "M\xFCller"
@@ -3895,7 +3895,7 @@ papers:
       affiliation: []
     unique_id: '2604.21723'
   -VPPZ8YAAAAJ:anf4URPfarAC:
-    citations: 1
+    citations: 2
     title: Deterministic generation of grid states with programmable nonlinear bosonic circuits
     year: '2026'
     authors: "YL Fur, J Lalueza-Pu\xE9rtolas, CS Mu\xF1oz, AM Heras, A Gonz\xE1lez-Tudela"
