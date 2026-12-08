@@ -1,9 +1,9 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-08'
   source: serpapi
 papers:
   -VPPZ8YAAAAJ:bFI3QPDXJZMC:
-    citations: 279
+    citations: 280
     author: &id001
     - given: "C. S\xE1nchez"
       family: "Mu\xF1oz"
@@ -480,7 +480,7 @@ papers:
         delay-in-days: 0
         URL: https://link.aps.org/licenses/aps-default-license
   -VPPZ8YAAAAJ:oNZyr7d5Mn4C:
-    citations: 160
+    citations: 161
     author: &id006
     - given: Wei
       family: Qin
@@ -1757,7 +1757,7 @@ papers:
         delay-in-days: 0
         URL: http://link.aps.org/licenses/aps-default-license
   -VPPZ8YAAAAJ:kz9GbA2Ns4gC:
-    citations: 88
+    citations: 89
     author: &id020
     - ORCID: https://orcid.org/0000-0002-8379-8921
       authenticated-orcid: true
