@@ -1,18 +1,5 @@
 author_id: -VPPZ8YAAAAJ
-citations_per_year:
-  '2014': 8
-  '2015': 33
-  '2016': 67
-  '2017': 99
-  '2018': 141
-  '2019': 167
-  '2020': 174
-  '2021': 260
-  '2022': 279
-  '2023': 278
-  '2024': 426
-  '2025': 541
-  '2026': 684
+citations_per_year: {}
 journal_summary:
 - count: 1
   first_author: 1
@@ -43,24 +30,15 @@ journal_summary:
   journal: PRX Quantum
   last_author: 2
 metadata:
-  last_updated: '2026-12-17'
+  last_updated: '2026-12-18'
   source: serpapi
-metrics:
-  citations:
-    all: 3181
-    since_2021: 2473
-  h_index:
-    all: 29
-    since_2021: 26
-  i10_index:
-    all: 44
-    since_2021: 41
+metrics: {}
 stats:
   peer_reviewed:
     count: 47
     first_author: 13
     last_author: 10
-    total_citations_from_entries: 3078
+    total_citations_from_entries: 3079
   preprints:
     count: 6
     first_author: 0
