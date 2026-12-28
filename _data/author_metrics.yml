@@ -30,7 +30,7 @@ journal_summary:
   journal: PRX Quantum
   last_author: 2
 metadata:
-  last_updated: '2026-12-25'
+  last_updated: '2026-12-28'
   source: serpapi
 metrics: {}
 stats:
@@ -38,7 +38,7 @@ stats:
     count: 47
     first_author: 13
     last_author: 10
-    total_citations_from_entries: 3100
+    total_citations_from_entries: 3106
   preprints:
     count: 6
     first_author: 0
